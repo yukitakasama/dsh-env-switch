@@ -1,0 +1,23 @@
+{
+  "name": "dsh-env-switch",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src/index.ts",
+    "cordis.patch.yml"
+  ],
+  "dependencies": {
+    "@deepseek-ai/schemastery": "^3.18.0",
+    "@deepseek-ai/dsh-settings": "^0.1.0-rc.6"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "description": "dsh 运行环境切换 bundle：/env 命令切换 bash / pwsh / git-bash，下一次消息或新会话实时让模型感知"
+}

@@ -1,0 +1,7 @@
+# dsh-env-switch bundle 层：运行环境切换（bash / pwsh / git-bash）。
+# 安装：dsh plugin --profile web add <仓库>/dsh-env-switch
+- insert:
+    - id: env-switch
+      name: dsh-env-switch
+      config:
+        defaultShell: git-bash

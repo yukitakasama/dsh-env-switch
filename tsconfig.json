@@ -1,0 +1,14 @@
+{
+  // 插件专用编译检查：extends 根 base 以获得 @deepseek-ai/dsh-* 的 src paths 映射。
+  // 用法：node node_modules/typescript/bin/tsc -p env-switch/tsconfig.json
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "declaration": false,
+    "declarationMap": false,
+    "composite": false,
+    "incremental": false,
+    "skipLibCheck": true
+  },
+  "include": ["src/index.ts"]
+}
