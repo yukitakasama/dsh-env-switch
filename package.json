@@ -2,11 +2,12 @@
   "name": "dsh-env-switch",
   "version": "0.1.0",
   "type": "module",
-  "main": "src/index.ts",
+  "main": "lib/index.js",
   "exports": {
-    ".": "./src/index.ts"
+    ".": "./lib/index.js"
   },
   "files": [
+    "lib/index.js",
     "src/index.ts",
     "cordis.patch.yml"
   ],
