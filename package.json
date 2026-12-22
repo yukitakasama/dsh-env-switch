@@ -1,6 +1,7 @@
 {
   "name": "dsh-env-switch",
   "version": "0.1.0",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
@@ -9,7 +10,9 @@
   "files": [
     "lib/index.js",
     "src/index.ts",
-    "cordis.patch.yml"
+    "cordis.patch.yml",
+    "LICENSE",
+    "NOTICE"
   ],
   "dependencies": {
     "@deepseek-ai/schemastery": "^3.18.0",

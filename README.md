@@ -73,3 +73,7 @@ node env-switch/verify-env.mjs
 - 切换的是**模型感知的环境与命令约定**（方言、路径、执行指导）；实际 shell 执行仍走当前组合挂载的 `ctx.shell` 执行器（Windows 上为 Git Bash）。pwsh 环境下模型通过 `pwsh -NoProfile -NonInteractive -Command "..."` 包装执行 PowerShell 命令。
 - 若要切换 `ctx.shell` 的执行器实现本身（bash-local ↔ pwsh-local），属于组合/配置层变更（profile 的 shell backend 行），不属于本插件范围。
 - 插件注册依赖 `settings`、`systemPrompt`、`shellEnv`、`commands` 服务（base bundle 均自带）。
+
+## 许可证
+
+[Yukitakasama Public License 1.0（YKPL-1.0）](https://github.com/yukitakasama/yukitakasama-public-license/blob/main/LICENSE)，以中文正式文本为准。此前版本未授予开源许可证；当前及后续版本按 YKPL 1.0 发布。见 [LICENSE](LICENSE) 和 [NOTICE](NOTICE)。
